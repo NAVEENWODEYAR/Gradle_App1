@@ -11,6 +11,7 @@ public class BatchController
 	@GetMapping
 	public ResponseEntity<String> greetMsg()
 	{
+System.out.println("Gradle application");
 		return new ResponseEntity<>("Gradle community welcomes you!,,", HttpStatus.TOO_MANY_REQUESTS);
 	}
 }
